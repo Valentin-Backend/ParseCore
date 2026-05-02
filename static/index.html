@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>ParseCore | Мощный инструмент для парсинга веб-данных</title>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div id="cursor-trail"></div>
+    <div class="particles" id="particles">
+        <div class="gradient-overlay"></div>
+    </div>
+    <div class="grid-overlay"></div>
+    <div class="glow-dots" id="glow-dots"></div>
+    <header>
+        <a class="logo" href="#">PARSE<span>CORE</span></a>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#features">Возможности</a></li>
+                <li><a href="#how-it-works">Как работает</a></li>
+                <li><a href="#use-cases">Примеры</a></li>
+                <li><a href="#demo">Демо</a></li>
+                <li><a href="#testimonials">Отзывы</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <a class="btn header-btn" href="#demo">Попробовать</a>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Мощный парсинг данных в один клик</h1>
+            <p>ParseCore - это современный инструмент для извлечения структурированных данных с веб-страниц. Получайте нужную информацию быстро и эффективно без сложных настроек.</p>
+            <div class="hero-btns">
+                <a class="btn btn-primary" href="#demo">Начать анализ</a>
+                <a class="btn" href="#how-it-works">Как это работает</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <svg viewbox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50,250 Q150,50 250,250 T450,250" fill="none" opacity="0.5" stroke="var(--primary)" stroke-width="2"></path>
+                <circle cx="50" cy="250" fill="var(--primary)" r="5"></circle>
+                <circle cx="150" cy="100" fill="var(--primary)" r="5"></circle>
+                <circle cx="250" cy="250" fill="var(--primary)" r="5"></circle>
+                <circle cx="350" cy="400" fill="var(--primary)" r="5"></circle>
+                <circle cx="450" cy="250" fill="var(--primary)" r="5"></circle>
+                <g transform="translate(250,250)">
+                    <rect fill="rgba(20,0,50,0.5)" height="80" rx="10" stroke="var(--primary)" stroke-width="2" width="160" x="-80" y="-40"></rect>
+                    <text dominant-baseline="middle" fill="var(--primary)" font-family="Arial" font-size="14" text-anchor="middle" x="0" y="0">Данные</text>
+                    <line stroke="var(--primary)" stroke-dasharray="5,5" stroke-width="2" x1="0" x2="0" y1="40" y2="100"></line>
+                    <rect fill="rgba(20,0,50,0.5)" height="120" rx="15" stroke="var(--primary)" stroke-width="2" width="240" x="-120" y="100"></rect>
+                    <text dominant-baseline="middle" fill="var(--primary)" font-family="Arial" font-size="14" text-anchor="middle" x="0" y="160">Результаты в Excel</text>
+                </g>
+            </svg>
+        </div>
+    </section>
+    <section class="section" id="features">
+        <div class="section-title">
+            <h2>Возможности ParseCore</h2>
+            <p>Наш инструмент предлагает широкий набор функций для эффективного парсинга веб-данных</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img alt="Парсинг метаданных" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"/>
+                </div>
+                <h3>Парсинг метаданных</h3>
+                <p>Извлекайте заголовки, описания, ключевые слова и другую метаинформацию с веб-страниц для SEO-анализа и маркетинговых исследований.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img alt="Сбор контента" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=60"/>
+                </div>
+                <h3>Сбор контента</h3>
+                <p>Автоматически собирайте текстовый контент, включая заголовки, абзацы, списки и другие структурные элементы страницы.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img alt="Экспорт в Excel" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=60"/>
+                </div>
+                <h3>Экспорт в Excel</h3>
+                <p>Сохраняйте извлеченные данные в удобном формате Excel для дальнейшего анализа и обработки в таблицах.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img alt="Быстрая обработка" src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=60"/>
+                </div>
+                <h3>Быстрая обработка</h3>
+                <p>Высокая скорость работы даже с большими объемами данных благодаря оптимизированным алгоритмам парсинга.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img alt="Безопасность" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=60"/>
+                </div>
+                <h3>Безопасность</h3>
+                <p>Работаем в рамках законодательства и соблюдаем правила robots.txt для этичного парсинга.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img alt="Фильтрация" src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=60"/>
+                </div>
+                <h3>Фильтрация данных</h3>
+                <p>Отсеивание дубликатов и нерелевантных данных прямо во время парсинга.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="how-it-works">
+        <div class="section-title">
+            <h2>Как работает ParseCore</h2>
+            <p>Всего несколько простых шагов отделяют вас от нужных данных</p>
+        </div>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Введите URL</h3>
+                    <p>Укажите адрес веб-страницы, с которой нужно извлечь данные. Это может быть любая публично доступная страница в интернете.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Анализ страницы</h3>
+                    <p>Наш алгоритм просканирует страницу, определит её структуру и выделит все значимые элементы контента.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Извлечение данных</h3>
+                    <p>Система извлечет нужные данные: заголовки, тексты, изображения, мета-теги и другую информацию в структурированном виде.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Получите результат</h3>
+                    <p>Скачайте готовый файл Excel с извлеченными данными или просмотрите их прямо в интерфейсе ParseCore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="use-cases">
+        <div class="section-title">
+            <h2>Примеры использования</h2>
+            <p>Как ParseCore помогает в реальных бизнес-задачах</p>
+        </div>
+        <div class="use-cases">
+            <div class="use-case-card">
+                <div class="use-case-icon">
+                    <img alt="SEO-анализ" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=60"/>
+                </div>
+                <h3>SEO-анализ</h3>
+                <p>Автоматический сбор мета-тегов и заголовков для анализа поисковой оптимизации конкурентов. Отслеживайте изменения в стратегиях SEO ваших конкурентов.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="use-case-icon">
+                    <img alt="Маркетинговые исследования" src="https://images.unsplash.com/photo-1552664730-d307ca884978"/>
+                </div>
+                <h3>Маркетинговые исследования</h3>
+                <p>Сбор цен, описаний и характеристик товаров для конкурентного анализа. Получайте актуальные данные о рынке в автоматическом режиме.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="use-case-icon">
+                    <img alt="Академические исследования" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"/>
+                </div>
+                <h3>Академические исследования</h3>
+                <p>Сбор и систематизация данных с научных сайтов для анализа и визуализации. Экономьте время на рутинных задачах сбора информации.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="demo">
+        <div class="section-title">
+            <h2>Попробуйте сами</h2>
+            <p>Протестируйте возможности ParseCore на любом сайте</p>
+        </div>
+        <div class="demo-container">
+            <div class="demo-header">
+                <h3>Анализатор веб-страниц</h3>
+                <input class="url-input" placeholder="Введите URL сайта (например, https://example.com)" type="text"/>
+            </div>
+            <button class="btn btn-primary" id="extract-btn">Извлечь данные</button>
+            <div class="demo-results" id="results">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Тип</th>
+                            <th>Тег</th>
+                            <th>Контент</th>
+                            <th>URL</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results-body">
+                    </tbody>
+                </table>
+            </div>
+            <button class="btn" id="download-btn" style="margin-top: 20px; display: none;">Скачать в Excel</button>
+        </div>
+    </section>
+    <section class="section" id="testimonials">
+        <div class="section-title">
+            <h2>Отзывы наших клиентов</h2>
+            <p>Что говорят пользователи о ParseCore</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "ParseCore значительно упростил наш процесс сбора данных для маркетинговых исследований. Теперь мы тратим на это в 5 раз меньше времени! Результаты точные, а интерфейс интуитивно понятный."
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">АК</div>
+                    <div class="author-info">
+                        <h4>Алексей Ковалев</h4>
+                        <p>Маркетинг-директор</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "Как SEO-специалист, я ежедневно анализирую сотни страниц. Благодаря ParseCore я автоматизировал 80% рутинной работы и могу сосредоточиться на анализе. Инструмент просто незаменим!"
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">ИС</div>
+                    <div class="author-info">
+                        <h4>Ирина Смирнова</h4>
+                        <p>SEO-эксперт</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "Простота использования и мощные возможности ParseCore впечатляют. Теперь сбор данных для моих академических исследований занимает минуты вместо дней. Рекомендую всем исследователям!"
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">ДП</div>
+                    <div class="author-info">
+                        <h4>Дмитрий Петров</h4>
+                        <p>Научный сотрудник</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="faq">
+        <div class="section-title">
+            <h2>Часто задаваемые вопросы</h2>
+            <p>Ответы на самые популярные вопросы о ParseCore</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Какие типы данных может извлекать ParseCore?</h3>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>ParseCore поддерживает извлечение текстового контента, мета-тегов, табличных данных и ссылок. Мы постоянно расширяем список поддерживаемых форматов.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Нужно ли устанавливать какое-либо ПО для использования ParseCore?</h3>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Нет, ParseCore работает полностью в браузере и не требует установки дополнительного программного обеспечения.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Можно ли парсить динамические сайты с JavaScript?</h3>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Да, ParseCore оснащён встроенным движком для обработки JavaScript и работы с динамически загружаемым контентом. Это позволяет извлекать данные даже из современных SPA-приложений.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Есть ли ограничения на объём извлекаемых данных?</h3>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>ParseCore полностью бесплатен и не имеет скрытых ограничений. Вы можете извлекать столько данных, сколько вам нужно.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Соответствует ли ParseCore требованиям GDPR и другим законам о защите данных?</h3>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Да, ParseCore полностью соответствует требованиям GDPR и другим нормам защиты данных. Мы не храним извлечённые данные дольше, чем необходимо для их обработки и выгрузки.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Как ParseCore обеспечивает точность извлечения данных?</h3>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Алгоритмы автоматически адаптируются к структуре страницы, а встроенные фильтры помогают очищать результаты от лишней информации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cta">
+        <h2>Готовы начать парсинг данных?</h2>
+        <p>Присоединяйтесь к тысячам профессионалов, которые уже используют ParseCore для автоматизации сбора веб-данных</p>
+        <a class="btn btn-primary" href="#demo">Попробовать бесплатно</a>
+    </section>
+    <footer>
+        <div class="footer-bottom">
+            <p>ParseCore © 2025 · Сделано с <span class="heart">♥</span> для цифрового будущего</p>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
